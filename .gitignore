@@ -1,0 +1,27 @@
+# === React / Vite / Node.js ===
+node_modules/
+.vite/
+dist/
+build/
+coverage/
+
+# === Temporary / debug / cache files ===
+*.log
+*.bin
+*.pb
+snapshot.*
+textures.*
+sdkbin-*
+adbcommand*
+emu-*
+cache.*
+screenshot*.*
+.DS_Store
+Thumbs.db
+
+# === VS Code & editors ===
+.vscode/
+*.code-workspace
+
+# === Windows junk ===
+$RECYCLE.BIN/

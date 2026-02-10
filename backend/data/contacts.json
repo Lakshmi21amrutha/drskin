@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1768148472603",
+    "name": "miya j",
+    "email": "miya@gmail.com",
+    "subject": "treatment realated",
+    "message": "Any pre doctor prescribtion needs?",
+    "createdAt": "2026-01-11T16:21:12.603Z"
+  },
+  {
+    "id": "1768200072746",
+    "name": "test user",
+    "email": "testuser@gmail.com",
+    "subject": "Facilities realted",
+    "message": "Hello, I would like to know more about the parking facilities available at your location.",
+    "createdAt": "2026-01-12T06:41:12.746Z"
+  }
+]

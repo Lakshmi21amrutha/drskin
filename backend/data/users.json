@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1768122439870",
+    "name": "miya j",
+    "email": "miya@gmail.com",
+    "phone": "9182736549",
+    "password": "$2a$10$.iNceZzfhKPvaYW6DnMBVO4S5oYbGQtroDpZEPpPYcif6OCv2MJhi",
+    "role": "user",
+    "createdAt": "2026-01-11T09:07:19.870Z"
+  },
+  {
+    "id": "1768199092855",
+    "name": "test user",
+    "email": "testuser@gmail.com",
+    "password": "$2a$10$u8wkNWDlMTCBwmD29j2Kee.rmzrPI/tRzV7oq/QYoFYpBNUaVW84W",
+    "phone": "9182736540",
+    "createdAt": "2026-01-12T06:24:52.855Z"
+  },
+  {
+    "id": "1768237940235",
+    "name": "admin",
+    "email": "admin@gmail.com",
+    "password": "$2a$10$yxKLuC8XK4Pl53v.4HYarOqpGhdpj/2abs1sipqEpFjdhaTjHKaT6",
+    "phone": "9037223755",
+    "createdAt": "2026-01-12T17:12:20.235Z"
+  },
+  {
+    "id": "1768297199073",
+    "name": "Drskinadmin",
+    "email": "dradmin@gmail.com",
+    "password": "$2a$10$HqLJPNXCe9WWa8376ZEziuiTY6jDcYEvf6vwY1OnM4RisUOzJcwh6",
+    "phone": "9037223775",
+    "createdAt": "2026-01-13T09:39:59.073Z"
+  }
+]

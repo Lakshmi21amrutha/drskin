@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1768144540063",
+    "userId": "1768122439870",
+    "name": "miya j",
+    "email": "miya@gmail.com",
+    "phone": "+919087654333",
+    "date": "2026-01-22",
+    "time": "04:00 PM",
+    "service": "Acne Treatment",
+    "message": "",
+    "status": "pending",
+    "createdAt": "2026-01-11T15:15:40.064Z"
+  },
+  {
+    "id": "1768199886174",
+    "userId": "1768199092855",
+    "name": "test user",
+    "email": "testuser@gmail.com",
+    "phone": "9182736455",
+    "date": "2026-01-15",
+    "time": "03:00 PM",
+    "service": "Balancing Treatment",
+    "message": "NO\n",
+    "status": "pending",
+    "createdAt": "2026-01-12T06:38:06.174Z"
+  }
+]
